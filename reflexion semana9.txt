@@ -1,0 +1,15 @@
+Que una plataforma tecnológica comunitaria funcione de manera
+estable y segura en un servidor es fundamental para garantizar
+que los ciudadanos puedan acceder a ella en cualquier momento
+sin interrupciones ni pérdida de información. Cuando una comunidad
+depende de una plataforma para registrar reportes, alertas o
+solicitudes, cualquier falla en el servidor puede significar
+que problemas urgentes no sean atendidos a tiempo, afectando
+directamente la calidad de vida de las personas. La estabilidad
+del servidor asegura que el servicio esté disponible de forma
+continua, mientras que la seguridad protege los datos sensibles
+de los usuarios frente a accesos no autorizados o ataques externos.
+Además, un servidor bien configurado con logs y monitoreo permite
+detectar errores rápidamente y corregirlos antes de que afecten
+a los usuarios. En definitiva, invertir en la estabilidad y
+seguridad del servidor es invertir en la confianza de la comunidad.
